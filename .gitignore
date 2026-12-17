@@ -1,0 +1,14 @@
+config.json
+config.yaml
+.env*
+*.sqlite3*
+*.db
+files/
+output/
+.wechat-tietu/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+cookies*
+*.log

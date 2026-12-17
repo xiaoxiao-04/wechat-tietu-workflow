@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信公众号贴图助手"
+  short_description: "面向多个内容赛道，制作公众号贴图、检查选题重复并跟踪发布进度"
+  default_prompt: "请用微信公众号贴图助手帮我配置公众号赛道，先试写一条，不上传。"
